@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nome": "God of War ",
+        "descricao": "God of War ",
+        "preco": 199.90,
+        "imagem": "godofwar.jpg"
+    },
+    {
+        "id": 2,
+        "nome": "Cyberpunk",
+        "descricao": "Cyberpunk",
+        "preco": 199.90,
+        "imagem": "cyberpunk.jpg"
+    },
+    {
+        "id": 3,
+        "nome": "Beyond: Two Souls",
+        "descricao": "Beyond: Two Souls",
+        "preco": 89.99,
+        "imagem": "beyondtwosouls.jpg"
+    },
+    {
+        "id": 4,
+        "nome": "Ghost of Tsushima",
+        "descricao": "Ghost of Tsushima",
+        "preco": 249.90,
+        "imagem": "ghostoftsushima.jpg"
+    },
+    {
+        "id": 5,
+        "nome": "The last of Us part I",
+        "descricao": "The last of Us part I",
+        "preco": 249.90,
+        "imagem": "thelastofus.jpg"
+    }
+]
